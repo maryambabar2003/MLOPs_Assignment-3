@@ -8,10 +8,10 @@ airflow.cfg
 
 # DVC
 .dvc/
-*.dvc
-.dvcignore
 
-# Data files
+# Keep DVC metadata files
+!!data/
+# Ignore actual data files (tracked by DVC)
 data/*.csv
 !data/.gitkeep
 
@@ -33,4 +33,3 @@ git_repo/.dvc/
 # OS
 .DS_Store
 Thumbs.db
-
