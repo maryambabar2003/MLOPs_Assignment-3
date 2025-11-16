@@ -2,9 +2,7 @@
 .dvc/
 
 # Keep DVC metadata files
-!*.dvc
-!data/*.dvc
-
+!!data/
 # Ignore actual data files (tracked by DVC)
 data/*.csv
 !data/.gitkeep
