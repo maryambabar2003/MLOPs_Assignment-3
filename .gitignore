@@ -1,0 +1,36 @@
+# Airflow
+logs/
+*.log
+*.pyc
+__pycache__/
+airflow.db
+airflow.cfg
+
+# DVC
+.dvc/
+*.dvc
+.dvcignore
+
+# Data files
+data/*.csv
+!data/.gitkeep
+
+# Git repository (local)
+git_repo/.git/
+git_repo/*.csv
+git_repo/.dvc/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
